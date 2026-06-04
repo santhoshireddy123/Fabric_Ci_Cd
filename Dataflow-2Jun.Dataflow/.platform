@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Dataflow",
+    "displayName": "Dataflow-2Jun"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "136818ab-abd8-af54-4206-4f5236c5142a"
+  }
+}

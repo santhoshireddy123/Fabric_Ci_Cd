@@ -1,0 +1,33 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {
+    "allowModernEvaluationEngine": true
+  },
+  "name": "Dataflow185614",
+  "queryGroups": [],
+  "documentLocale": "en-US",
+  "queriesMetadata": {
+    "input": {
+      "queryId": "c1e5422b-fe9a-47b5-a080-9fa78f999887",
+      "queryName": "input"
+    },
+    "input_DataDestination": {
+      "queryId": "e4607a53-a564-4dbb-8ade-b47da982e7ed",
+      "queryName": "input_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    }
+  },
+  "connections": [
+    {
+      "path": "https://shruadls.blob.core.windows.net",
+      "kind": "AzureBlobs",
+      "connectionId": "{\"ClusterId\":\"46da3797-a20f-44c6-9bba-39534c051528\",\"DatasourceId\":\"8ea74b9b-a325-450d-bc41-78be3fc12967\"}"
+    },
+    {
+      "path": "Warehouse",
+      "kind": "Warehouse",
+      "connectionId": "{\"ClusterId\":\"46da3797-a20f-44c6-9bba-39534c051528\",\"DatasourceId\":\"66033175-6ffb-4536-859b-13ca2e0359c8\"}"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Dataflow",
+    "displayName": "df_learning"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "7a349b8c-7274-8f13-4112-bc222d98b0e1"
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "name": "input",
+    "path": "/Files",
+    "target": {
+      "type": "AzureBlobStorage",
+      "azureBlobStorage": {
+        "connectionId": "1f4c7221-cf25-424e-a208-53d3b0365ccd",
+        "location": "https://shruadls.blob.core.windows.net",
+        "subpath": "/input"
+      }
+    }
+  }
+]

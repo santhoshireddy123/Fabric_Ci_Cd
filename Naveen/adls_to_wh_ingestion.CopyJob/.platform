@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "CopyJob",
+    "displayName": "adls_to_wh_ingestion"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "31021232-af30-a902-4d53-226d167f9149"
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "name": "banking_lakehouse",
+    "path": "/Files/data_access",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Files/banking_lakehouse",
+        "itemId": "9d5e5c3f-5eff-4ec0-a022-6256c1a015a2",
+        "workspaceId": "0daed0aa-7697-4b90-9585-2ae80e2d2446"
+      }
+    }
+  }
+]

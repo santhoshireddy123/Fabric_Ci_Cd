@@ -1,0 +1,84 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {
+    "allowModernEvaluationEngine": true
+  },
+  "name": "banking_tables_profiling",
+  "queryGroups": [],
+  "documentLocale": "en-US",
+  "queriesMetadata": {
+    "accounts csv": {
+      "queryId": "5cf34c1b-f86d-4afd-9b31-98a830814a65",
+      "queryName": "accounts csv",
+      "loadEnabled": false
+    },
+    "branches csv": {
+      "queryId": "da65a673-fe1d-4340-b3c9-4b4e544daa48",
+      "queryName": "branches csv",
+      "loadEnabled": false
+    },
+    "customers csv": {
+      "queryId": "ee69f827-7e97-4671-ab99-bcecbce49a0d",
+      "queryName": "customers csv",
+      "loadEnabled": false
+    },
+    "loans csv": {
+      "queryId": "6c6ae35e-002f-4f06-a6f0-edc66c9ddcd5",
+      "queryName": "loans csv",
+      "loadEnabled": false
+    },
+    "transactions csv": {
+      "queryId": "6a2c29ea-b201-4b58-92a8-e83772e5be9c",
+      "queryName": "transactions csv",
+      "loadEnabled": false
+    },
+    "transactions_late_arriving csv": {
+      "queryId": "8ec0458f-8513-44bb-a89f-c6f9622b8e44",
+      "queryName": "transactions_late_arriving csv",
+      "loadEnabled": false
+    },
+    "accounts csv_DataDestination": {
+      "queryId": "b9ecd78c-c32f-4057-b5f9-4bf117597b44",
+      "queryName": "accounts csv_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "branches csv_DataDestination": {
+      "queryId": "320df757-b8c9-4148-b961-c7f71f0925ce",
+      "queryName": "branches csv_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "customers csv_DataDestination": {
+      "queryId": "dbc156a9-6c0a-403d-a154-38e749a2c36a",
+      "queryName": "customers csv_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "loans csv_DataDestination": {
+      "queryId": "a030b287-c776-458b-a7f1-e43cdcf8bb42",
+      "queryName": "loans csv_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "transactions csv_DataDestination": {
+      "queryId": "37eb0009-9ad7-4cfc-9621-4a1844a38d73",
+      "queryName": "transactions csv_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "transactions_late_arriving csv_DataDestination": {
+      "queryId": "af694b53-d250-4adc-ae7a-027f7277f48b",
+      "queryName": "transactions_late_arriving csv_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    }
+  },
+  "connections": [
+    {
+      "path": "Lakehouse",
+      "kind": "Lakehouse",
+      "connectionId": "{\"ClusterId\":\"46da3797-a20f-44c6-9bba-39534c051528\",\"DatasourceId\":\"829c328f-aa20-487c-ace9-4b9ba8ba2470\"}"
+    }
+  ]
+}
